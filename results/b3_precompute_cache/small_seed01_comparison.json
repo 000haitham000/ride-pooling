@@ -1,0 +1,950 @@
+{
+  "scenario": "small_seed01_2v_6n_2u",
+  "scenario_group": "small",
+  "replicate": 1,
+  "seed": 1105,
+  "inputs": {
+    "vehicles": 2,
+    "normal_requests": 6,
+    "urgent_requests": 2
+  },
+  "algorithms": [
+    {
+      "algorithm": "B0 - Greedy Insertion",
+      "metrics": {
+        "normal_total": 6,
+        "normal_accepted": 5,
+        "normal_acceptance_rate": 0.8333333333333334,
+        "urgent_total": 2,
+        "urgent_dispatcher_accepted": 1,
+        "urgent_accepted_within_hard_cap": 1,
+        "urgent_hard_cap_service_rate": 0.5,
+        "urgent_accepted_outside_hard_cap": 0,
+        "urgent_rejected": 1,
+        "urgent_escalated": 1,
+        "urgent_rejected_not_escalated": 0,
+        "mean_normal_probability_all_candidates": 0.6751126296523018,
+        "mean_normal_probability_accepted": 0.6390660901212777,
+        "runtime_seconds": 0.0011384250001356122,
+        "runtime_median_seconds": 0.0011384250001356122,
+        "runtime_mean_seconds": 0.0011384250001356122,
+        "runtime_stdev_seconds": 0.0
+      },
+      "repeat_runtime_seconds": [
+        0.0011384250001356122
+      ],
+      "first_run_detail": {
+        "algorithm": "B0 - Greedy Insertion",
+        "requests": [
+          {
+            "request": "R1",
+            "type": "normal",
+            "time": 0.0,
+            "origin": "A",
+            "destination": "B",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 1.0,
+            "potential": 0.0,
+            "score": 1.0,
+            "arrival_time": 4.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R2",
+            "type": "normal",
+            "time": 0.75,
+            "origin": "A",
+            "destination": "B",
+            "selected_vehicle": "V2",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.6065306597126334,
+            "potential": 0.0,
+            "score": 0.6065306597126334,
+            "arrival_time": 8.75,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R3",
+            "type": "normal",
+            "time": 1.5,
+            "origin": "B",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": false,
+            "escalated": false,
+            "probability": 0.8553453273074225,
+            "potential": 0.0,
+            "score": 0.8553453273074225,
+            "arrival_time": null,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "U1",
+            "type": "urgent",
+            "time": 1.5125,
+            "origin": "B",
+            "destination": "A",
+            "selected_vehicle": null,
+            "accepted": false,
+            "escalated": true,
+            "probability": null,
+            "potential": null,
+            "score": null,
+            "arrival_time": null,
+            "arrival_limit": 7.5125,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R4",
+            "type": "normal",
+            "time": 2.25,
+            "origin": "D",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.2326236579172927,
+            "potential": 0.0,
+            "score": 0.2326236579172927,
+            "arrival_time": 14.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "U2",
+            "type": "urgent",
+            "time": 2.7625,
+            "origin": "B",
+            "destination": "D",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.8379593279986484,
+            "potential": 0.0,
+            "score": 0.8379593279986484,
+            "arrival_time": 11.0,
+            "arrival_limit": 13.2625,
+            "urgent_hard_cap_met": true
+          },
+          {
+            "request": "R5",
+            "type": "normal",
+            "time": 3.0,
+            "origin": "B",
+            "destination": "A",
+            "selected_vehicle": "V2",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.4873610767136191,
+            "potential": 0.0,
+            "score": 0.4873610767136191,
+            "arrival_time": 12.75,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R6",
+            "type": "normal",
+            "time": 3.75,
+            "origin": "B",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.8688150562628432,
+            "potential": 0.0,
+            "score": 0.8688150562628432,
+            "arrival_time": 14.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          }
+        ],
+        "summary": {
+          "normal_total": 6,
+          "normal_accepted": 5,
+          "urgent_total": 2,
+          "urgent_accepted": 1,
+          "urgent_escalated": 1,
+          "mean_normal_probability": 0.6751126296523018,
+          "runtime_seconds": 0.0011384250001356122
+        }
+      }
+    },
+    {
+      "algorithm": "B1 - Potential-aware",
+      "metrics": {
+        "normal_total": 6,
+        "normal_accepted": 5,
+        "normal_acceptance_rate": 0.8333333333333334,
+        "urgent_total": 2,
+        "urgent_dispatcher_accepted": 1,
+        "urgent_accepted_within_hard_cap": 1,
+        "urgent_hard_cap_service_rate": 0.5,
+        "urgent_accepted_outside_hard_cap": 0,
+        "urgent_rejected": 1,
+        "urgent_escalated": 1,
+        "urgent_rejected_not_escalated": 0,
+        "mean_normal_probability_all_candidates": 0.6751126296523018,
+        "mean_normal_probability_accepted": 0.6390660901212777,
+        "runtime_seconds": 0.000938618999953178,
+        "runtime_median_seconds": 0.000938618999953178,
+        "runtime_mean_seconds": 0.000938618999953178,
+        "runtime_stdev_seconds": 0.0
+      },
+      "repeat_runtime_seconds": [
+        0.000938618999953178
+      ],
+      "first_run_detail": {
+        "algorithm": "B1 - Potential-aware",
+        "requests": [
+          {
+            "request": "R1",
+            "type": "normal",
+            "time": 0.0,
+            "origin": "A",
+            "destination": "B",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 1.0,
+            "potential": 0.6193158746514021,
+            "score": 0.8096579373257011,
+            "arrival_time": 4.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R2",
+            "type": "normal",
+            "time": 0.75,
+            "origin": "A",
+            "destination": "B",
+            "selected_vehicle": "V2",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.6065306597126334,
+            "potential": 0.5361394518015358,
+            "score": 0.5713350557570847,
+            "arrival_time": 8.75,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R3",
+            "type": "normal",
+            "time": 1.5,
+            "origin": "B",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": false,
+            "escalated": false,
+            "probability": 0.8553453273074225,
+            "potential": 0.4942053328001187,
+            "score": 0.6747753300537707,
+            "arrival_time": null,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "U1",
+            "type": "urgent",
+            "time": 1.5125,
+            "origin": "B",
+            "destination": "A",
+            "selected_vehicle": null,
+            "accepted": false,
+            "escalated": true,
+            "probability": null,
+            "potential": null,
+            "score": null,
+            "arrival_time": null,
+            "arrival_limit": 7.5125,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R4",
+            "type": "normal",
+            "time": 2.25,
+            "origin": "D",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.2326236579172927,
+            "potential": 0.5186024490206101,
+            "score": 0.3756130534689514,
+            "arrival_time": 14.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "U2",
+            "type": "urgent",
+            "time": 2.7625,
+            "origin": "B",
+            "destination": "D",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.8379593279986484,
+            "potential": 0.0,
+            "score": 0.8379593279986484,
+            "arrival_time": 11.0,
+            "arrival_limit": 13.2625,
+            "urgent_hard_cap_met": true
+          },
+          {
+            "request": "R5",
+            "type": "normal",
+            "time": 3.0,
+            "origin": "B",
+            "destination": "A",
+            "selected_vehicle": "V2",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.4873610767136191,
+            "potential": 0.6075894032701066,
+            "score": 0.5474752399918629,
+            "arrival_time": 12.75,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R6",
+            "type": "normal",
+            "time": 3.75,
+            "origin": "B",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.8688150562628432,
+            "potential": 0.5579062388359407,
+            "score": 0.7133606475493919,
+            "arrival_time": 14.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          }
+        ],
+        "summary": {
+          "normal_total": 6,
+          "normal_accepted": 5,
+          "urgent_total": 2,
+          "urgent_accepted": 1,
+          "urgent_escalated": 1,
+          "mean_normal_probability": 0.6751126296523018,
+          "runtime_seconds": 0.000938618999953178
+        }
+      }
+    },
+    {
+      "algorithm": "B2 - Precomputation",
+      "metrics": {
+        "normal_total": 6,
+        "normal_accepted": 5,
+        "normal_acceptance_rate": 0.8333333333333334,
+        "urgent_total": 2,
+        "urgent_dispatcher_accepted": 1,
+        "urgent_accepted_within_hard_cap": 1,
+        "urgent_hard_cap_service_rate": 0.5,
+        "urgent_accepted_outside_hard_cap": 0,
+        "urgent_rejected": 1,
+        "urgent_escalated": 1,
+        "urgent_rejected_not_escalated": 0,
+        "mean_normal_probability_all_candidates": 0.6751126296523018,
+        "mean_normal_probability_accepted": 0.6390660901212777,
+        "runtime_seconds": 0.0012816769999517419,
+        "runtime_median_seconds": 0.0012816769999517419,
+        "runtime_mean_seconds": 0.0012816769999517419,
+        "runtime_stdev_seconds": 0.0
+      },
+      "repeat_runtime_seconds": [
+        0.0012816769999517419
+      ],
+      "first_run_detail": {
+        "algorithm": "B2 - Precomputation",
+        "requests": [
+          {
+            "request": "R1",
+            "type": "normal",
+            "time": 0.0,
+            "origin": "A",
+            "destination": "B",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 1.0,
+            "potential": 0.6193158746514021,
+            "score": 0.8096579373257011,
+            "arrival_time": 4.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R2",
+            "type": "normal",
+            "time": 0.75,
+            "origin": "A",
+            "destination": "B",
+            "selected_vehicle": "V2",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.6065306597126334,
+            "potential": 0.5361394518015358,
+            "score": 0.5713350557570847,
+            "arrival_time": 8.75,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R3",
+            "type": "normal",
+            "time": 1.5,
+            "origin": "B",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": false,
+            "escalated": false,
+            "probability": 0.8553453273074225,
+            "potential": 0.49420533280011864,
+            "score": 0.6747753300537706,
+            "arrival_time": null,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "U1",
+            "type": "urgent",
+            "time": 1.5125,
+            "origin": "B",
+            "destination": "A",
+            "selected_vehicle": null,
+            "accepted": false,
+            "escalated": true,
+            "probability": null,
+            "potential": null,
+            "score": null,
+            "arrival_time": null,
+            "arrival_limit": 7.5125,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R4",
+            "type": "normal",
+            "time": 2.25,
+            "origin": "D",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.2326236579172927,
+            "potential": 0.5186024490206101,
+            "score": 0.3756130534689514,
+            "arrival_time": 14.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "U2",
+            "type": "urgent",
+            "time": 2.7625,
+            "origin": "B",
+            "destination": "D",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.8379593279986484,
+            "potential": 0.0,
+            "score": 0.8379593279986484,
+            "arrival_time": 11.0,
+            "arrival_limit": 13.2625,
+            "urgent_hard_cap_met": true
+          },
+          {
+            "request": "R5",
+            "type": "normal",
+            "time": 3.0,
+            "origin": "B",
+            "destination": "A",
+            "selected_vehicle": "V2",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.4873610767136191,
+            "potential": 0.6075894032701066,
+            "score": 0.5474752399918629,
+            "arrival_time": 12.75,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          },
+          {
+            "request": "R6",
+            "type": "normal",
+            "time": 3.75,
+            "origin": "B",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.8688150562628432,
+            "potential": 0.5579062388359407,
+            "score": 0.7133606475493919,
+            "arrival_time": 14.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null
+          }
+        ],
+        "summary": {
+          "normal_total": 6,
+          "normal_accepted": 5,
+          "urgent_total": 2,
+          "urgent_accepted": 1,
+          "urgent_escalated": 1,
+          "mean_normal_probability": 0.6751126296523018,
+          "runtime_seconds": 0.0012816769999517419
+        }
+      }
+    },
+    {
+      "algorithm": "B3 - Urgent Extension",
+      "metrics": {
+        "normal_total": 6,
+        "normal_accepted": 3,
+        "normal_acceptance_rate": 0.5,
+        "urgent_total": 2,
+        "urgent_dispatcher_accepted": 1,
+        "urgent_accepted_within_hard_cap": 1,
+        "urgent_hard_cap_service_rate": 0.5,
+        "urgent_accepted_outside_hard_cap": 0,
+        "urgent_rejected": 1,
+        "urgent_escalated": 1,
+        "urgent_rejected_not_escalated": 0,
+        "mean_normal_probability_all_candidates": 0.5650262596356397,
+        "mean_normal_probability_accepted": 0.8251152386584922,
+        "runtime_seconds": 0.010843254999599594,
+        "runtime_median_seconds": 0.010843254999599594,
+        "runtime_mean_seconds": 0.010843254999599594,
+        "runtime_stdev_seconds": 0.0
+      },
+      "repeat_runtime_seconds": [
+        0.010843254999599594
+      ],
+      "first_run_detail": {
+        "algorithm": "B3 - Urgent Extension",
+        "requests": [
+          {
+            "request": "R1",
+            "type": "normal",
+            "time": 0.0,
+            "origin": "A",
+            "destination": "B",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 1.0,
+            "potential": 0.6193158746514021,
+            "score": 0.8096579373257011,
+            "adjusted_score": 1.8983874543989447,
+            "urgent_readiness": {
+              "coverage": 0.35,
+              "quality": 0.29859973170735754,
+              "lower_tail": 0.0,
+              "readiness": 0.24193989268294303,
+              "mean_readiness": 0.24193989268294303,
+              "horizons": [
+                {
+                  "time": 4.0,
+                  "coverage": 0.35,
+                  "quality": 0.29859973170735754,
+                  "lower_tail": 0.0,
+                  "readiness": 0.24193989268294303
+                },
+                {
+                  "time": 8.0,
+                  "coverage": 0.35,
+                  "quality": 0.29859973170735754,
+                  "lower_tail": 0.0,
+                  "readiness": 0.24193989268294303
+                }
+              ]
+            },
+            "arrival_time": 4.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null,
+            "candidate_hard_cap_met_before_relocation": null,
+            "nearest_candidate_arrival_before_relocation": null,
+            "assigned_vehicle": "V1",
+            "relocated_request": null,
+            "relocation_target": null,
+            "relocation_moves": [],
+            "relocation_attempts": []
+          },
+          {
+            "request": "R2",
+            "type": "normal",
+            "time": 0.75,
+            "origin": "A",
+            "destination": "B",
+            "selected_vehicle": "V2",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.6065306597126334,
+            "potential": 0.5361394518015358,
+            "score": 0.5713350557570847,
+            "adjusted_score": 1.6600645728303283,
+            "urgent_readiness": {
+              "coverage": 0.35,
+              "quality": 0.29859973170735754,
+              "lower_tail": 0.0,
+              "readiness": 0.24193989268294303,
+              "mean_readiness": 0.24193989268294303,
+              "horizons": [
+                {
+                  "time": 4.75,
+                  "coverage": 0.35,
+                  "quality": 0.29859973170735754,
+                  "lower_tail": 0.0,
+                  "readiness": 0.24193989268294303
+                },
+                {
+                  "time": 8.75,
+                  "coverage": 0.35,
+                  "quality": 0.29859973170735754,
+                  "lower_tail": 0.0,
+                  "readiness": 0.24193989268294303
+                }
+              ]
+            },
+            "arrival_time": 8.75,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null,
+            "candidate_hard_cap_met_before_relocation": null,
+            "nearest_candidate_arrival_before_relocation": null,
+            "assigned_vehicle": "V2",
+            "relocated_request": null,
+            "relocation_target": null,
+            "relocation_moves": [],
+            "relocation_attempts": []
+          },
+          {
+            "request": "R3",
+            "type": "normal",
+            "time": 1.5,
+            "origin": "B",
+            "destination": "E",
+            "selected_vehicle": "V2",
+            "accepted": false,
+            "escalated": false,
+            "probability": 0.635638673826052,
+            "potential": 0.563440839847866,
+            "score": 0.5995397568369589,
+            "adjusted_score": 1.6882692739102025,
+            "urgent_readiness": {
+              "coverage": 0.35,
+              "quality": 0.29859973170735754,
+              "lower_tail": 0.0,
+              "readiness": 0.24193989268294303,
+              "mean_readiness": 0.24193989268294303,
+              "horizons": [
+                {
+                  "time": 5.5,
+                  "coverage": 0.35,
+                  "quality": 0.29859973170735754,
+                  "lower_tail": 0.0,
+                  "readiness": 0.24193989268294303
+                },
+                {
+                  "time": 9.5,
+                  "coverage": 0.35,
+                  "quality": 0.29859973170735754,
+                  "lower_tail": 0.0,
+                  "readiness": 0.24193989268294303
+                }
+              ]
+            },
+            "arrival_time": null,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null,
+            "candidate_hard_cap_met_before_relocation": null,
+            "nearest_candidate_arrival_before_relocation": null,
+            "assigned_vehicle": null,
+            "relocated_request": null,
+            "relocation_target": null,
+            "relocation_moves": [],
+            "relocation_attempts": []
+          },
+          {
+            "request": "U1",
+            "type": "urgent",
+            "time": 1.5125,
+            "origin": "B",
+            "destination": "A",
+            "selected_vehicle": null,
+            "accepted": false,
+            "escalated": true,
+            "probability": null,
+            "potential": null,
+            "score": null,
+            "adjusted_score": null,
+            "urgent_readiness": null,
+            "arrival_time": null,
+            "arrival_limit": 7.5125,
+            "urgent_hard_cap_met": null,
+            "candidate_hard_cap_met_before_relocation": false,
+            "nearest_candidate_arrival_before_relocation": 8.0,
+            "assigned_vehicle": null,
+            "relocated_request": null,
+            "relocation_target": null,
+            "relocation_moves": [],
+            "relocation_attempts": []
+          },
+          {
+            "request": "R4",
+            "type": "normal",
+            "time": 2.25,
+            "origin": "D",
+            "destination": "E",
+            "selected_vehicle": "V2",
+            "accepted": false,
+            "escalated": false,
+            "probability": 0.10539922456186433,
+            "potential": 0.58805392138336,
+            "score": 0.34672657297261217,
+            "adjusted_score": 1.4354560900458557,
+            "urgent_readiness": {
+              "coverage": 0.35,
+              "quality": 0.29859973170735754,
+              "lower_tail": 0.0,
+              "readiness": 0.24193989268294303,
+              "mean_readiness": 0.24193989268294303,
+              "horizons": [
+                {
+                  "time": 6.25,
+                  "coverage": 0.35,
+                  "quality": 0.29859973170735754,
+                  "lower_tail": 0.0,
+                  "readiness": 0.24193989268294303
+                },
+                {
+                  "time": 10.25,
+                  "coverage": 0.35,
+                  "quality": 0.29859973170735754,
+                  "lower_tail": 0.0,
+                  "readiness": 0.24193989268294303
+                }
+              ]
+            },
+            "arrival_time": null,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null,
+            "candidate_hard_cap_met_before_relocation": null,
+            "nearest_candidate_arrival_before_relocation": null,
+            "assigned_vehicle": null,
+            "relocated_request": null,
+            "relocation_target": null,
+            "relocation_moves": [],
+            "relocation_attempts": []
+          },
+          {
+            "request": "U2",
+            "type": "urgent",
+            "time": 2.7625,
+            "origin": "B",
+            "destination": "D",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.8379593279986484,
+            "potential": 0.0,
+            "score": 0.8379593279986484,
+            "adjusted_score": null,
+            "urgent_readiness": null,
+            "arrival_time": 11.0,
+            "arrival_limit": 13.2625,
+            "urgent_hard_cap_met": true,
+            "candidate_hard_cap_met_before_relocation": true,
+            "nearest_candidate_arrival_before_relocation": 11.0,
+            "assigned_vehicle": "V1",
+            "relocated_request": null,
+            "relocation_target": null,
+            "relocation_moves": [],
+            "relocation_attempts": []
+          },
+          {
+            "request": "R5",
+            "type": "normal",
+            "time": 3.0,
+            "origin": "B",
+            "destination": "A",
+            "selected_vehicle": "V1",
+            "accepted": false,
+            "escalated": false,
+            "probability": 0.17377394345044514,
+            "potential": 0.5405389992151871,
+            "score": 0.35715647133281614,
+            "adjusted_score": 0.9330027449629759,
+            "urgent_readiness": {
+              "coverage": 0.275,
+              "quality": 0.2217571640842787,
+              "lower_tail": 0.0,
+              "readiness": 0.12796583858447994,
+              "mean_readiness": 0.1849528656337115,
+              "horizons": [
+                {
+                  "time": 7.0,
+                  "coverage": 0.2,
+                  "quality": 0.14491459646119983,
+                  "lower_tail": 0.0,
+                  "readiness": 0.12796583858447994
+                },
+                {
+                  "time": 11.0,
+                  "coverage": 0.35,
+                  "quality": 0.29859973170735754,
+                  "lower_tail": 0.0,
+                  "readiness": 0.24193989268294303
+                }
+              ]
+            },
+            "arrival_time": null,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null,
+            "candidate_hard_cap_met_before_relocation": null,
+            "nearest_candidate_arrival_before_relocation": null,
+            "assigned_vehicle": null,
+            "relocated_request": null,
+            "relocation_target": null,
+            "relocation_moves": [],
+            "relocation_attempts": []
+          },
+          {
+            "request": "R6",
+            "type": "normal",
+            "time": 3.75,
+            "origin": "B",
+            "destination": "E",
+            "selected_vehicle": "V1",
+            "accepted": true,
+            "escalated": false,
+            "probability": 0.8688150562628432,
+            "potential": 0.5579062388359407,
+            "score": 0.7133606475493919,
+            "adjusted_score": 1.5895983052663516,
+            "urgent_readiness": {
+              "coverage": 0.4,
+              "quality": 0.3166363514301875,
+              "lower_tail": 0.0,
+              "readiness": 0.19471947949265772,
+              "mean_readiness": 0.26665454057207494,
+              "horizons": [
+                {
+                  "time": 7.75,
+                  "coverage": 0.3,
+                  "quality": 0.22429869873164435,
+                  "lower_tail": 0.0,
+                  "readiness": 0.19471947949265772
+                },
+                {
+                  "time": 11.75,
+                  "coverage": 0.5,
+                  "quality": 0.4089740041287306,
+                  "lower_tail": 0.0,
+                  "readiness": 0.3385896016514922
+                }
+              ]
+            },
+            "arrival_time": 14.0,
+            "arrival_limit": null,
+            "urgent_hard_cap_met": null,
+            "candidate_hard_cap_met_before_relocation": null,
+            "nearest_candidate_arrival_before_relocation": null,
+            "assigned_vehicle": "V1",
+            "relocated_request": null,
+            "relocation_target": null,
+            "relocation_moves": [],
+            "relocation_attempts": []
+          }
+        ],
+        "summary": {
+          "normal_total": 6,
+          "normal_accepted": 3,
+          "urgent_total": 2,
+          "urgent_accepted": 1,
+          "urgent_escalated": 1,
+          "mean_normal_probability": 0.5650262596356397,
+          "runtime_seconds": 0.010843254999599594
+        },
+        "final_fleet": [
+          {
+            "vehicle_id": "V1",
+            "location": "A",
+            "current_time": 3.75,
+            "current_load": 1,
+            "next_stop": {
+              "request": "R1",
+              "stop": "dropoff",
+              "location": "B",
+              "arrival_time": 4.0
+            },
+            "tour": [
+              {
+                "request": "R1",
+                "stop": "dropoff",
+                "location": "B"
+              },
+              {
+                "request": "R6",
+                "stop": "pickup",
+                "location": "B"
+              },
+              {
+                "request": "U2",
+                "stop": "pickup",
+                "location": "B"
+              },
+              {
+                "request": "U2",
+                "stop": "dropoff",
+                "location": "D"
+              },
+              {
+                "request": "R6",
+                "stop": "dropoff",
+                "location": "E"
+              }
+            ]
+          },
+          {
+            "vehicle_id": "V2",
+            "location": "B",
+            "current_time": 3.75,
+            "current_load": 0,
+            "next_stop": {
+              "request": "R2",
+              "stop": "pickup",
+              "location": "A",
+              "arrival_time": 4.75
+            },
+            "tour": [
+              {
+                "request": "R2",
+                "stop": "pickup",
+                "location": "A"
+              },
+              {
+                "request": "R2",
+                "stop": "dropoff",
+                "location": "B"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

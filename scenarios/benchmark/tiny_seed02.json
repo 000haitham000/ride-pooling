@@ -1,0 +1,245 @@
+{
+  "scenario_name": "tiny_seed02_2v_6n_2u",
+  "description": "Deterministic benchmark scenario generated from a fixed seed. All four algorithms receive identical requests, event times, random values, network, capacities, and constraints. Urgent events are interleaved.",
+  "seed": 14105,
+  "network": {
+    "locations": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "roads": [
+      [
+        "A",
+        "B",
+        4
+      ],
+      [
+        "B",
+        "C",
+        3
+      ],
+      [
+        "C",
+        "D",
+        4
+      ],
+      [
+        "D",
+        "E",
+        3
+      ],
+      [
+        "A",
+        "C",
+        6
+      ],
+      [
+        "C",
+        "E",
+        5
+      ]
+    ]
+  },
+  "parameters": {
+    "mu": 0.5,
+    "omega": 0.5,
+    "delay_allowance": 6
+  },
+  "vehicles": [
+    {
+      "vehicle_id": "V1",
+      "location": "A",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V2",
+      "location": "B",
+      "capacity": 4
+    }
+  ],
+  "normal_requests": [
+    {
+      "request_id": "R1",
+      "origin": "D",
+      "destination": "E",
+      "time": 0.0,
+      "random_value": 0.339186,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 1.0
+    },
+    {
+      "request_id": "R2",
+      "origin": "C",
+      "destination": "D",
+      "time": 0.75,
+      "random_value": 0.857874,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 1.75
+    },
+    {
+      "request_id": "R3",
+      "origin": "D",
+      "destination": "A",
+      "time": 1.5,
+      "random_value": 0.073698,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 2.5
+    },
+    {
+      "request_id": "R4",
+      "origin": "B",
+      "destination": "C",
+      "time": 2.25,
+      "random_value": 0.822825,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 3.25
+    },
+    {
+      "request_id": "R5",
+      "origin": "E",
+      "destination": "C",
+      "time": 3.0,
+      "random_value": 0.450473,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 4.0
+    },
+    {
+      "request_id": "R6",
+      "origin": "E",
+      "destination": "B",
+      "time": 3.75,
+      "random_value": 0.722858,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 4.75
+    }
+  ],
+  "urgent_requests": [
+    {
+      "request_id": "U1",
+      "origin": "B",
+      "destination": "D",
+      "time": 1.5125,
+      "random_value": 0.642157,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U2",
+      "origin": "A",
+      "destination": "B",
+      "time": 2.7625,
+      "random_value": 0.579685,
+      "case": "urgent"
+    }
+  ],
+  "generation": {
+    "normal_interval": 0.75,
+    "urgent_interleaved": true
+  },
+  "scenario_group": "tiny",
+  "replicate": 2
+}

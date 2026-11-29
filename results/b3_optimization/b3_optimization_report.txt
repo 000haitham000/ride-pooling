@@ -1,0 +1,19 @@
+B3 SEARCH OPTIMIZATION: BEFORE VS AFTER
+
+Method: same 15 deterministic instances, requests, random values, network, vehicle capacity, deadlines, hard cap, and algorithm parameters. Baseline and optimized code were run independently.
+
+Changes:
+1. Reuse urgent insertion options already calculated for each relocation state instead of calculating them a second time immediately afterward.
+2. Memoize visited relocation states using fleet tours, request assignments, and the set of already moved requests. Duplicate branches reached by a different move order are skipped.
+3. No change to relocation depth, feasibility checks, scoring, urgent hard-cap policy, or acceptance logic. The relocation_attempts diagnostic list is shorter because duplicate states are no longer re-explored.
+
+Results (five independent seeds per size):
+Small: baseline mean 0.021761s; optimized mean 0.020834s; runtime reduction 4.26%; speedup 1.04x; normal acceptance 46.7%; urgent hard-cap service 20.0%.
+Medium: baseline mean 0.434342s; optimized mean 0.338260s; runtime reduction 22.12%; speedup 1.28x; normal acceptance 54.0%; urgent hard-cap service 55.0%.
+Large: baseline mean 6.233239s; optimized mean 2.928426s; runtime reduction 53.02%; speedup 2.13x; normal acceptance 60.0%; urgent hard-cap service 67.5%.
+
+Relocation attempt records: 21850 before vs 13347 after (38.9% fewer diagnostic/branch attempts).
+Correctness: all operational request outputs for B0, B1, B2, and B3 were identical for all 15 instances after excluding the relocation_attempts diagnostic list. Selected vehicles, accept/reject/escalate decisions, probabilities, arrival times, relocation plan, and hard-cap outcomes were unchanged.
+Tests: 27 passed.
+
+Interpretation: speed improvement is modest for Small, meaningful for Medium, and substantial for Large. The largest observed large-instance runtime fell from 22.58s to 7.78s. The algorithm still has a scaling bottleneck at larger relocation trees; this optimization reduces repeated work without changing the search policy, but does not establish scalability for arbitrarily large fleets.

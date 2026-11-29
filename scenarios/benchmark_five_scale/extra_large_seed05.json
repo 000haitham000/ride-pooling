@@ -1,0 +1,2883 @@
+{
+  "scenario_name": "extra_large_seed05_12v_100n_20u",
+  "description": "Deterministic benchmark scenario generated from a fixed seed. All four algorithms receive identical requests, event times, random values, network, capacities, and constraints. Urgent events are interleaved.",
+  "seed": 48405,
+  "network": {
+    "locations": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "roads": [
+      [
+        "A",
+        "B",
+        4
+      ],
+      [
+        "B",
+        "C",
+        3
+      ],
+      [
+        "C",
+        "D",
+        4
+      ],
+      [
+        "D",
+        "E",
+        3
+      ],
+      [
+        "A",
+        "C",
+        6
+      ],
+      [
+        "C",
+        "E",
+        5
+      ]
+    ]
+  },
+  "parameters": {
+    "mu": 0.5,
+    "omega": 0.5,
+    "delay_allowance": 6
+  },
+  "vehicles": [
+    {
+      "vehicle_id": "V1",
+      "location": "A",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V2",
+      "location": "B",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V3",
+      "location": "C",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V4",
+      "location": "D",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V5",
+      "location": "E",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V6",
+      "location": "A",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V7",
+      "location": "B",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V8",
+      "location": "C",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V9",
+      "location": "D",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V10",
+      "location": "E",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V11",
+      "location": "A",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V12",
+      "location": "B",
+      "capacity": 4
+    }
+  ],
+  "normal_requests": [
+    {
+      "request_id": "R1",
+      "origin": "A",
+      "destination": "D",
+      "time": 0.0,
+      "random_value": 0.067748,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 1.0
+    },
+    {
+      "request_id": "R2",
+      "origin": "E",
+      "destination": "C",
+      "time": 0.6,
+      "random_value": 0.849102,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 1.6
+    },
+    {
+      "request_id": "R3",
+      "origin": "D",
+      "destination": "C",
+      "time": 1.2,
+      "random_value": 0.014792,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 2.2
+    },
+    {
+      "request_id": "R4",
+      "origin": "C",
+      "destination": "A",
+      "time": 1.8,
+      "random_value": 0.233417,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 2.8
+    },
+    {
+      "request_id": "R5",
+      "origin": "E",
+      "destination": "D",
+      "time": 2.4,
+      "random_value": 0.513857,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 3.4
+    },
+    {
+      "request_id": "R6",
+      "origin": "A",
+      "destination": "D",
+      "time": 3.0,
+      "random_value": 0.23153,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 4.0
+    },
+    {
+      "request_id": "R7",
+      "origin": "D",
+      "destination": "A",
+      "time": 3.6,
+      "random_value": 0.85302,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 4.6
+    },
+    {
+      "request_id": "R8",
+      "origin": "D",
+      "destination": "B",
+      "time": 4.2,
+      "random_value": 0.255687,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 5.2
+    },
+    {
+      "request_id": "R9",
+      "origin": "D",
+      "destination": "C",
+      "time": 4.8,
+      "random_value": 0.036614,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 5.8
+    },
+    {
+      "request_id": "R10",
+      "origin": "C",
+      "destination": "A",
+      "time": 5.4,
+      "random_value": 0.771526,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 6.4
+    },
+    {
+      "request_id": "R11",
+      "origin": "B",
+      "destination": "A",
+      "time": 6.0,
+      "random_value": 0.9729,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 7.0
+    },
+    {
+      "request_id": "R12",
+      "origin": "A",
+      "destination": "D",
+      "time": 6.6,
+      "random_value": 0.270103,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 7.6
+    },
+    {
+      "request_id": "R13",
+      "origin": "A",
+      "destination": "B",
+      "time": 7.2,
+      "random_value": 0.567627,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 8.2
+    },
+    {
+      "request_id": "R14",
+      "origin": "A",
+      "destination": "C",
+      "time": 7.8,
+      "random_value": 0.406994,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 8.8
+    },
+    {
+      "request_id": "R15",
+      "origin": "D",
+      "destination": "B",
+      "time": 8.4,
+      "random_value": 0.632982,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 9.4
+    },
+    {
+      "request_id": "R16",
+      "origin": "A",
+      "destination": "B",
+      "time": 9.0,
+      "random_value": 0.611972,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 10.0
+    },
+    {
+      "request_id": "R17",
+      "origin": "D",
+      "destination": "E",
+      "time": 9.6,
+      "random_value": 0.311978,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 10.6
+    },
+    {
+      "request_id": "R18",
+      "origin": "D",
+      "destination": "C",
+      "time": 10.2,
+      "random_value": 0.236434,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 11.2
+    },
+    {
+      "request_id": "R19",
+      "origin": "B",
+      "destination": "C",
+      "time": 10.8,
+      "random_value": 0.892396,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 11.8
+    },
+    {
+      "request_id": "R20",
+      "origin": "A",
+      "destination": "E",
+      "time": 11.4,
+      "random_value": 0.780912,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 12.4
+    },
+    {
+      "request_id": "R21",
+      "origin": "A",
+      "destination": "B",
+      "time": 12.0,
+      "random_value": 0.834305,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 13.0
+    },
+    {
+      "request_id": "R22",
+      "origin": "C",
+      "destination": "D",
+      "time": 12.6,
+      "random_value": 0.795484,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 13.6
+    },
+    {
+      "request_id": "R23",
+      "origin": "E",
+      "destination": "D",
+      "time": 13.2,
+      "random_value": 0.115132,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 14.2
+    },
+    {
+      "request_id": "R24",
+      "origin": "C",
+      "destination": "D",
+      "time": 13.8,
+      "random_value": 0.461557,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 14.8
+    },
+    {
+      "request_id": "R25",
+      "origin": "E",
+      "destination": "A",
+      "time": 14.4,
+      "random_value": 0.844182,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 15.4
+    },
+    {
+      "request_id": "R26",
+      "origin": "E",
+      "destination": "A",
+      "time": 15.0,
+      "random_value": 0.909971,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 16.0
+    },
+    {
+      "request_id": "R27",
+      "origin": "C",
+      "destination": "E",
+      "time": 15.6,
+      "random_value": 0.55251,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 16.6
+    },
+    {
+      "request_id": "R28",
+      "origin": "E",
+      "destination": "D",
+      "time": 16.2,
+      "random_value": 0.908572,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 17.2
+    },
+    {
+      "request_id": "R29",
+      "origin": "C",
+      "destination": "B",
+      "time": 16.8,
+      "random_value": 0.826057,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 17.8
+    },
+    {
+      "request_id": "R30",
+      "origin": "C",
+      "destination": "A",
+      "time": 17.4,
+      "random_value": 0.641558,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 18.4
+    },
+    {
+      "request_id": "R31",
+      "origin": "A",
+      "destination": "B",
+      "time": 18.0,
+      "random_value": 0.874103,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 19.0
+    },
+    {
+      "request_id": "R32",
+      "origin": "A",
+      "destination": "C",
+      "time": 18.6,
+      "random_value": 0.920865,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 19.6
+    },
+    {
+      "request_id": "R33",
+      "origin": "C",
+      "destination": "B",
+      "time": 19.2,
+      "random_value": 0.776141,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 20.2
+    },
+    {
+      "request_id": "R34",
+      "origin": "B",
+      "destination": "C",
+      "time": 19.8,
+      "random_value": 0.391687,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 20.8
+    },
+    {
+      "request_id": "R35",
+      "origin": "E",
+      "destination": "C",
+      "time": 20.4,
+      "random_value": 0.992012,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 21.4
+    },
+    {
+      "request_id": "R36",
+      "origin": "A",
+      "destination": "B",
+      "time": 21.0,
+      "random_value": 0.360724,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 22.0
+    },
+    {
+      "request_id": "R37",
+      "origin": "D",
+      "destination": "B",
+      "time": 21.6,
+      "random_value": 0.31419,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 22.6
+    },
+    {
+      "request_id": "R38",
+      "origin": "A",
+      "destination": "C",
+      "time": 22.2,
+      "random_value": 0.76656,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 23.2
+    },
+    {
+      "request_id": "R39",
+      "origin": "C",
+      "destination": "E",
+      "time": 22.8,
+      "random_value": 0.197961,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 23.8
+    },
+    {
+      "request_id": "R40",
+      "origin": "E",
+      "destination": "A",
+      "time": 23.4,
+      "random_value": 0.21198,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 24.4
+    },
+    {
+      "request_id": "R41",
+      "origin": "C",
+      "destination": "D",
+      "time": 24.0,
+      "random_value": 0.590625,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 25.0
+    },
+    {
+      "request_id": "R42",
+      "origin": "A",
+      "destination": "E",
+      "time": 24.6,
+      "random_value": 0.393369,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 25.6
+    },
+    {
+      "request_id": "R43",
+      "origin": "C",
+      "destination": "B",
+      "time": 25.2,
+      "random_value": 0.549798,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 26.2
+    },
+    {
+      "request_id": "R44",
+      "origin": "B",
+      "destination": "C",
+      "time": 25.8,
+      "random_value": 0.97162,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 26.8
+    },
+    {
+      "request_id": "R45",
+      "origin": "C",
+      "destination": "B",
+      "time": 26.4,
+      "random_value": 0.607728,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 27.4
+    },
+    {
+      "request_id": "R46",
+      "origin": "C",
+      "destination": "E",
+      "time": 27.0,
+      "random_value": 0.09576,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 28.0
+    },
+    {
+      "request_id": "R47",
+      "origin": "D",
+      "destination": "B",
+      "time": 27.6,
+      "random_value": 0.06139,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 28.6
+    },
+    {
+      "request_id": "R48",
+      "origin": "B",
+      "destination": "A",
+      "time": 28.2,
+      "random_value": 0.822034,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 29.2
+    },
+    {
+      "request_id": "R49",
+      "origin": "E",
+      "destination": "A",
+      "time": 28.8,
+      "random_value": 0.736979,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 29.8
+    },
+    {
+      "request_id": "R50",
+      "origin": "D",
+      "destination": "E",
+      "time": 29.4,
+      "random_value": 0.521512,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 30.4
+    },
+    {
+      "request_id": "R51",
+      "origin": "D",
+      "destination": "E",
+      "time": 30.0,
+      "random_value": 0.034725,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 31.0
+    },
+    {
+      "request_id": "R52",
+      "origin": "E",
+      "destination": "A",
+      "time": 30.6,
+      "random_value": 0.58018,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 31.6
+    },
+    {
+      "request_id": "R53",
+      "origin": "B",
+      "destination": "A",
+      "time": 31.2,
+      "random_value": 0.764419,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 32.2
+    },
+    {
+      "request_id": "R54",
+      "origin": "C",
+      "destination": "A",
+      "time": 31.8,
+      "random_value": 0.011089,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 32.8
+    },
+    {
+      "request_id": "R55",
+      "origin": "B",
+      "destination": "A",
+      "time": 32.4,
+      "random_value": 0.507892,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 33.4
+    },
+    {
+      "request_id": "R56",
+      "origin": "C",
+      "destination": "E",
+      "time": 33.0,
+      "random_value": 0.242056,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 34.0
+    },
+    {
+      "request_id": "R57",
+      "origin": "C",
+      "destination": "A",
+      "time": 33.6,
+      "random_value": 0.770063,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 34.6
+    },
+    {
+      "request_id": "R58",
+      "origin": "C",
+      "destination": "D",
+      "time": 34.2,
+      "random_value": 0.492125,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 35.2
+    },
+    {
+      "request_id": "R59",
+      "origin": "C",
+      "destination": "B",
+      "time": 34.8,
+      "random_value": 0.052336,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 35.8
+    },
+    {
+      "request_id": "R60",
+      "origin": "D",
+      "destination": "E",
+      "time": 35.4,
+      "random_value": 0.877603,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 36.4
+    },
+    {
+      "request_id": "R61",
+      "origin": "D",
+      "destination": "E",
+      "time": 36.0,
+      "random_value": 0.408687,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 37.0
+    },
+    {
+      "request_id": "R62",
+      "origin": "C",
+      "destination": "D",
+      "time": 36.6,
+      "random_value": 0.057612,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 37.6
+    },
+    {
+      "request_id": "R63",
+      "origin": "A",
+      "destination": "C",
+      "time": 37.2,
+      "random_value": 0.402877,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 38.2
+    },
+    {
+      "request_id": "R64",
+      "origin": "B",
+      "destination": "E",
+      "time": 37.8,
+      "random_value": 0.878217,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 38.8
+    },
+    {
+      "request_id": "R65",
+      "origin": "E",
+      "destination": "A",
+      "time": 38.4,
+      "random_value": 0.060842,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 39.4
+    },
+    {
+      "request_id": "R66",
+      "origin": "D",
+      "destination": "C",
+      "time": 39.0,
+      "random_value": 0.64385,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 40.0
+    },
+    {
+      "request_id": "R67",
+      "origin": "E",
+      "destination": "C",
+      "time": 39.6,
+      "random_value": 0.105735,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 40.6
+    },
+    {
+      "request_id": "R68",
+      "origin": "C",
+      "destination": "B",
+      "time": 40.2,
+      "random_value": 0.678989,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 41.2
+    },
+    {
+      "request_id": "R69",
+      "origin": "C",
+      "destination": "D",
+      "time": 40.8,
+      "random_value": 0.395372,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 41.8
+    },
+    {
+      "request_id": "R70",
+      "origin": "A",
+      "destination": "B",
+      "time": 41.4,
+      "random_value": 0.20652,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 42.4
+    },
+    {
+      "request_id": "R71",
+      "origin": "E",
+      "destination": "D",
+      "time": 42.0,
+      "random_value": 0.289399,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 43.0
+    },
+    {
+      "request_id": "R72",
+      "origin": "B",
+      "destination": "D",
+      "time": 42.6,
+      "random_value": 0.816502,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 43.6
+    },
+    {
+      "request_id": "R73",
+      "origin": "D",
+      "destination": "A",
+      "time": 43.2,
+      "random_value": 0.68671,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 44.2
+    },
+    {
+      "request_id": "R74",
+      "origin": "A",
+      "destination": "B",
+      "time": 43.8,
+      "random_value": 0.870155,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 44.8
+    },
+    {
+      "request_id": "R75",
+      "origin": "D",
+      "destination": "B",
+      "time": 44.4,
+      "random_value": 0.039998,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 45.4
+    },
+    {
+      "request_id": "R76",
+      "origin": "A",
+      "destination": "C",
+      "time": 45.0,
+      "random_value": 0.048039,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 46.0
+    },
+    {
+      "request_id": "R77",
+      "origin": "A",
+      "destination": "C",
+      "time": 45.6,
+      "random_value": 0.828163,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 46.6
+    },
+    {
+      "request_id": "R78",
+      "origin": "C",
+      "destination": "B",
+      "time": 46.2,
+      "random_value": 0.597393,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 47.2
+    },
+    {
+      "request_id": "R79",
+      "origin": "D",
+      "destination": "A",
+      "time": 46.8,
+      "random_value": 0.6528,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 47.8
+    },
+    {
+      "request_id": "R80",
+      "origin": "D",
+      "destination": "E",
+      "time": 47.4,
+      "random_value": 0.223443,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 48.4
+    },
+    {
+      "request_id": "R81",
+      "origin": "A",
+      "destination": "B",
+      "time": 48.0,
+      "random_value": 0.172877,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 49.0
+    },
+    {
+      "request_id": "R82",
+      "origin": "E",
+      "destination": "D",
+      "time": 48.6,
+      "random_value": 0.002187,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 49.6
+    },
+    {
+      "request_id": "R83",
+      "origin": "D",
+      "destination": "A",
+      "time": 49.2,
+      "random_value": 0.135412,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 50.2
+    },
+    {
+      "request_id": "R84",
+      "origin": "A",
+      "destination": "E",
+      "time": 49.8,
+      "random_value": 0.088017,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 50.8
+    },
+    {
+      "request_id": "R85",
+      "origin": "D",
+      "destination": "E",
+      "time": 50.4,
+      "random_value": 0.507406,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 51.4
+    },
+    {
+      "request_id": "R86",
+      "origin": "A",
+      "destination": "D",
+      "time": 51.0,
+      "random_value": 0.47116,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 52.0
+    },
+    {
+      "request_id": "R87",
+      "origin": "B",
+      "destination": "C",
+      "time": 51.6,
+      "random_value": 0.184457,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 52.6
+    },
+    {
+      "request_id": "R88",
+      "origin": "D",
+      "destination": "A",
+      "time": 52.2,
+      "random_value": 0.440627,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 53.2
+    },
+    {
+      "request_id": "R89",
+      "origin": "D",
+      "destination": "B",
+      "time": 52.8,
+      "random_value": 0.772609,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 53.8
+    },
+    {
+      "request_id": "R90",
+      "origin": "D",
+      "destination": "A",
+      "time": 53.4,
+      "random_value": 0.351562,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 54.4
+    },
+    {
+      "request_id": "R91",
+      "origin": "C",
+      "destination": "E",
+      "time": 54.0,
+      "random_value": 0.41148,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 55.0
+    },
+    {
+      "request_id": "R92",
+      "origin": "C",
+      "destination": "A",
+      "time": 54.6,
+      "random_value": 0.044006,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 55.6
+    },
+    {
+      "request_id": "R93",
+      "origin": "B",
+      "destination": "C",
+      "time": 55.2,
+      "random_value": 0.957844,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 56.2
+    },
+    {
+      "request_id": "R94",
+      "origin": "C",
+      "destination": "B",
+      "time": 55.8,
+      "random_value": 0.972405,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 56.8
+    },
+    {
+      "request_id": "R95",
+      "origin": "E",
+      "destination": "C",
+      "time": 56.4,
+      "random_value": 0.555408,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 57.4
+    },
+    {
+      "request_id": "R96",
+      "origin": "D",
+      "destination": "E",
+      "time": 57.0,
+      "random_value": 0.808867,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 58.0
+    },
+    {
+      "request_id": "R97",
+      "origin": "E",
+      "destination": "D",
+      "time": 57.6,
+      "random_value": 0.47716,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 58.6
+    },
+    {
+      "request_id": "R98",
+      "origin": "E",
+      "destination": "D",
+      "time": 58.2,
+      "random_value": 0.450846,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 59.2
+    },
+    {
+      "request_id": "R99",
+      "origin": "A",
+      "destination": "E",
+      "time": 58.8,
+      "random_value": 0.834887,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 59.8
+    },
+    {
+      "request_id": "R100",
+      "origin": "E",
+      "destination": "D",
+      "time": 59.4,
+      "random_value": 0.187096,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 60.4
+    }
+  ],
+  "urgent_requests": [
+    {
+      "request_id": "U1",
+      "origin": "C",
+      "destination": "D",
+      "time": 3.0386,
+      "random_value": 0.792775,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U2",
+      "origin": "B",
+      "destination": "E",
+      "time": 5.8671,
+      "random_value": 0.240295,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U3",
+      "origin": "A",
+      "destination": "D",
+      "time": 8.6957,
+      "random_value": 0.9292,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U4",
+      "origin": "D",
+      "destination": "E",
+      "time": 11.5243,
+      "random_value": 0.575303,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U5",
+      "origin": "A",
+      "destination": "E",
+      "time": 14.3529,
+      "random_value": 0.428753,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U6",
+      "origin": "A",
+      "destination": "B",
+      "time": 17.1814,
+      "random_value": 0.457221,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U7",
+      "origin": "A",
+      "destination": "E",
+      "time": 20.01,
+      "random_value": 0.4548,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U8",
+      "origin": "D",
+      "destination": "C",
+      "time": 22.8386,
+      "random_value": 0.574224,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U9",
+      "origin": "E",
+      "destination": "D",
+      "time": 25.6671,
+      "random_value": 0.047766,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U10",
+      "origin": "A",
+      "destination": "C",
+      "time": 28.4957,
+      "random_value": 0.644024,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U11",
+      "origin": "E",
+      "destination": "A",
+      "time": 31.3243,
+      "random_value": 0.168623,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U12",
+      "origin": "C",
+      "destination": "A",
+      "time": 34.1529,
+      "random_value": 0.827051,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U13",
+      "origin": "E",
+      "destination": "D",
+      "time": 36.9814,
+      "random_value": 0.836759,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U14",
+      "origin": "A",
+      "destination": "D",
+      "time": 39.81,
+      "random_value": 0.372768,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U15",
+      "origin": "A",
+      "destination": "C",
+      "time": 42.6386,
+      "random_value": 0.258063,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U16",
+      "origin": "C",
+      "destination": "E",
+      "time": 45.4671,
+      "random_value": 0.133907,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U17",
+      "origin": "A",
+      "destination": "D",
+      "time": 48.2957,
+      "random_value": 0.68421,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U18",
+      "origin": "E",
+      "destination": "D",
+      "time": 51.1243,
+      "random_value": 0.044442,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U19",
+      "origin": "B",
+      "destination": "D",
+      "time": 53.9529,
+      "random_value": 0.648523,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U20",
+      "origin": "C",
+      "destination": "A",
+      "time": 56.7814,
+      "random_value": 0.315994,
+      "case": "urgent"
+    }
+  ],
+  "generation": {
+    "normal_interval": 0.6,
+    "urgent_interleaved": true
+  },
+  "scenario_group": "extra_large",
+  "replicate": 5
+}

@@ -1,0 +1,56 @@
+FIVE-SCALE FOUR-ALGORITHM BENCHMARK REPORT
+
+Design: 5 workload sizes × 5 deterministic seeds = 25 independent scenarios. All four algorithms receive identical inputs within each scenario.
+
+Workload sizes:
+Tiny: 2 vehicles, 6 normal requests, 2 urgent requests.
+Small: 3 vehicles, 10 normal requests, 3 urgent requests.
+Medium: 5 vehicles, 30 normal requests, 6 urgent requests.
+Large: 8 vehicles, 60 normal requests, 12 urgent requests.
+Extra Large: 12 vehicles, 100 normal requests, 20 urgent requests.
+
+Mean results by workload size (mean ± sample SD; percentages):
+
+TINY
+  B0 - Greedy Insertion: normal acceptance 50.0% ± 26.4%; urgent hard-cap service 20.0% ± 27.4%; mean normal accepted 3.00; mean urgent served 0.40; median scenario runtime 0.0005s; max scenario median 0.0008s
+  B1 - Potential-aware: normal acceptance 50.0% ± 26.4%; urgent hard-cap service 20.0% ± 27.4%; mean normal accepted 3.00; mean urgent served 0.40; median scenario runtime 0.0008s; max scenario median 0.0010s
+  B2 - Precomputation: normal acceptance 50.0% ± 26.4%; urgent hard-cap service 20.0% ± 27.4%; mean normal accepted 3.00; mean urgent served 0.40; median scenario runtime 0.0008s; max scenario median 0.0011s
+  B3 - Urgent Extension: normal acceptance 50.0% ± 23.6%; urgent hard-cap service 20.0% ± 27.4%; mean normal accepted 3.00; mean urgent served 0.40; median scenario runtime 0.0168s; max scenario median 0.0441s
+
+SMALL
+  B0 - Greedy Insertion: normal acceptance 66.0% ± 11.4%; urgent hard-cap service 13.3% ± 18.3%; mean normal accepted 6.60; mean urgent served 0.40; median scenario runtime 0.0017s; max scenario median 0.0035s
+  B1 - Potential-aware: normal acceptance 66.0% ± 11.4%; urgent hard-cap service 13.3% ± 18.3%; mean normal accepted 6.60; mean urgent served 0.40; median scenario runtime 0.0026s; max scenario median 0.0067s
+  B2 - Precomputation: normal acceptance 66.0% ± 11.4%; urgent hard-cap service 13.3% ± 18.3%; mean normal accepted 6.60; mean urgent served 0.40; median scenario runtime 0.0027s; max scenario median 0.0050s
+  B3 - Urgent Extension: normal acceptance 50.0% ± 15.8%; urgent hard-cap service 33.3% ± 23.6%; mean normal accepted 5.00; mean urgent served 1.00; median scenario runtime 0.0556s; max scenario median 0.0665s
+
+MEDIUM
+  B0 - Greedy Insertion: normal acceptance 70.0% ± 8.2%; urgent hard-cap service 43.3% ± 14.9%; mean normal accepted 21.00; mean urgent served 2.60; median scenario runtime 0.0082s; max scenario median 0.0101s
+  B1 - Potential-aware: normal acceptance 70.0% ± 8.5%; urgent hard-cap service 43.3% ± 19.0%; mean normal accepted 21.00; mean urgent served 2.60; median scenario runtime 0.0253s; max scenario median 0.0299s
+  B2 - Precomputation: normal acceptance 70.0% ± 8.5%; urgent hard-cap service 43.3% ± 19.0%; mean normal accepted 21.00; mean urgent served 2.60; median scenario runtime 0.0155s; max scenario median 0.0241s
+  B3 - Urgent Extension: normal acceptance 55.3% ± 6.5%; urgent hard-cap service 53.3% ± 7.5%; mean normal accepted 16.60; mean urgent served 3.20; median scenario runtime 0.9238s; max scenario median 1.8319s
+
+LARGE
+  B0 - Greedy Insertion: normal acceptance 79.0% ± 3.7%; urgent hard-cap service 63.3% ± 11.2%; mean normal accepted 47.40; mean urgent served 7.60; median scenario runtime 0.0169s; max scenario median 0.0227s
+  B1 - Potential-aware: normal acceptance 77.7% ± 4.8%; urgent hard-cap service 60.0% ± 9.1%; mean normal accepted 46.60; mean urgent served 7.20; median scenario runtime 0.1493s; max scenario median 0.1641s
+  B2 - Precomputation: normal acceptance 77.7% ± 4.8%; urgent hard-cap service 60.0% ± 9.1%; mean normal accepted 46.60; mean urgent served 7.20; median scenario runtime 0.0522s; max scenario median 0.0562s
+  B3 - Urgent Extension: normal acceptance 63.3% ± 6.0%; urgent hard-cap service 66.7% ± 11.8%; mean normal accepted 38.00; mean urgent served 8.00; median scenario runtime 0.9828s; max scenario median 1.5624s
+
+EXTRA_LARGE
+  B0 - Greedy Insertion: normal acceptance 87.2% ± 3.6%; urgent hard-cap service 70.0% ± 17.0%; mean normal accepted 87.20; mean urgent served 14.00; median scenario runtime 0.0218s; max scenario median 0.0245s
+  B1 - Potential-aware: normal acceptance 87.6% ± 3.2%; urgent hard-cap service 70.0% ± 17.0%; mean normal accepted 87.60; mean urgent served 14.00; median scenario runtime 0.7998s; max scenario median 0.8312s
+  B2 - Precomputation: normal acceptance 87.6% ± 3.2%; urgent hard-cap service 70.0% ± 17.0%; mean normal accepted 87.60; mean urgent served 14.00; median scenario runtime 0.1252s; max scenario median 0.1343s
+  B3 - Urgent Extension: normal acceptance 79.4% ± 3.3%; urgent hard-cap service 81.0% ± 11.9%; mean normal accepted 79.40; mean urgent served 16.20; median scenario runtime 1.5924s; max scenario median 1.8178s
+
+Interpretation:
+- Tiny: all methods have the same urgent-service mean; B3 reserve overhead provides no observed service gain.
+- Small: B3 improves urgent hard-cap service versus the common baselines, while normal acceptance is lower.
+- Medium: B3 improves urgent service by 10 percentage points over the baselines, with a normal-service trade-off.
+- Large: B3 has the highest urgent-service mean, but its gain over B0 is modest (3.4 percentage points).
+- Extra Large: B3 improves urgent service by 11 percentage points over B0/B1/B2, with lower normal acceptance.
+- B1 and B2 decisions are checked for equivalence by the benchmark runner; B2 is the faster implementation of the potential calculation in larger cases.
+- B3 is an urgent-priority policy, not a universal winner. Its computation remains more expensive than the baselines.
+
+Urgent service denominator: all urgent requests in the scenario. A request counts as served only if accepted and its arrival is within request_time + 1.5 × direct_travel_time.
+The five seeds are independent workload replications. Runtime uses one execution per scenario in this result set and is machine-dependent. For publication, increase seed count and repeat timing measurements; do not claim statistical significance from these five seeds alone.
+
+Validation: 28 unit/regression tests passed. B1/B2 equivalence checks ran for all 25 scenarios. B3 before/after operational outputs were identical on the paired 15 Small/Medium/Large scenarios.

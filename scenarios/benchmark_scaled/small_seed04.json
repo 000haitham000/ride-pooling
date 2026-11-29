@@ -1,0 +1,362 @@
+{
+  "scenario_name": "small_seed04_3v_10n_3u",
+  "description": "Deterministic benchmark scenario generated from a fixed seed. All four algorithms receive identical requests, event times, random values, network, capacities, and constraints. Urgent events are interleaved.",
+  "seed": 35105,
+  "network": {
+    "locations": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "roads": [
+      [
+        "A",
+        "B",
+        4
+      ],
+      [
+        "B",
+        "C",
+        3
+      ],
+      [
+        "C",
+        "D",
+        4
+      ],
+      [
+        "D",
+        "E",
+        3
+      ],
+      [
+        "A",
+        "C",
+        6
+      ],
+      [
+        "C",
+        "E",
+        5
+      ]
+    ]
+  },
+  "parameters": {
+    "mu": 0.5,
+    "omega": 0.5,
+    "delay_allowance": 6
+  },
+  "vehicles": [
+    {
+      "vehicle_id": "V1",
+      "location": "A",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V2",
+      "location": "B",
+      "capacity": 4
+    },
+    {
+      "vehicle_id": "V3",
+      "location": "C",
+      "capacity": 4
+    }
+  ],
+  "normal_requests": [
+    {
+      "request_id": "R1",
+      "origin": "E",
+      "destination": "D",
+      "time": 0.0,
+      "random_value": 0.290801,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 1.0
+    },
+    {
+      "request_id": "R2",
+      "origin": "B",
+      "destination": "C",
+      "time": 0.75,
+      "random_value": 0.220136,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 1.75
+    },
+    {
+      "request_id": "R3",
+      "origin": "C",
+      "destination": "B",
+      "time": 1.5,
+      "random_value": 0.17761,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 2.5
+    },
+    {
+      "request_id": "R4",
+      "origin": "A",
+      "destination": "E",
+      "time": 2.25,
+      "random_value": 0.804255,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 3.25
+    },
+    {
+      "request_id": "R5",
+      "origin": "D",
+      "destination": "B",
+      "time": 3.0,
+      "random_value": 0.851146,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 4.0
+    },
+    {
+      "request_id": "R6",
+      "origin": "A",
+      "destination": "C",
+      "time": 3.75,
+      "random_value": 0.913287,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 4.75
+    },
+    {
+      "request_id": "R7",
+      "origin": "D",
+      "destination": "B",
+      "time": 4.5,
+      "random_value": 0.959455,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 5.5
+    },
+    {
+      "request_id": "R8",
+      "origin": "A",
+      "destination": "D",
+      "time": 5.25,
+      "random_value": 0.401738,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 6.25
+    },
+    {
+      "request_id": "R9",
+      "origin": "C",
+      "destination": "A",
+      "time": 6.0,
+      "random_value": 0.9144,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 7.0
+    },
+    {
+      "request_id": "R10",
+      "origin": "C",
+      "destination": "B",
+      "time": 6.75,
+      "random_value": 0.855837,
+      "future_requests": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "future_time": 7.75
+    }
+  ],
+  "urgent_requests": [
+    {
+      "request_id": "U1",
+      "origin": "E",
+      "destination": "D",
+      "time": 1.95,
+      "random_value": 0.01392,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U2",
+      "origin": "A",
+      "destination": "B",
+      "time": 3.6375,
+      "random_value": 0.902297,
+      "case": "urgent"
+    },
+    {
+      "request_id": "U3",
+      "origin": "D",
+      "destination": "E",
+      "time": 5.325,
+      "random_value": 0.578911,
+      "case": "urgent"
+    }
+  ],
+  "generation": {
+    "normal_interval": 0.75,
+    "urgent_interleaved": true
+  },
+  "scenario_group": "small",
+  "replicate": 4
+}

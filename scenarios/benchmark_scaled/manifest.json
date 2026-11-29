@@ -1,0 +1,152 @@
+[
+  {
+    "file": "small_seed01.json",
+    "scenario": "small_seed01_3v_10n_3u",
+    "group": "small",
+    "replicate": 1,
+    "seed": 5105,
+    "vehicles": 3,
+    "normal_requests": 10,
+    "urgent_requests": 3
+  },
+  {
+    "file": "small_seed02.json",
+    "scenario": "small_seed02_3v_10n_3u",
+    "group": "small",
+    "replicate": 2,
+    "seed": 15105,
+    "vehicles": 3,
+    "normal_requests": 10,
+    "urgent_requests": 3
+  },
+  {
+    "file": "small_seed03.json",
+    "scenario": "small_seed03_3v_10n_3u",
+    "group": "small",
+    "replicate": 3,
+    "seed": 25105,
+    "vehicles": 3,
+    "normal_requests": 10,
+    "urgent_requests": 3
+  },
+  {
+    "file": "small_seed04.json",
+    "scenario": "small_seed04_3v_10n_3u",
+    "group": "small",
+    "replicate": 4,
+    "seed": 35105,
+    "vehicles": 3,
+    "normal_requests": 10,
+    "urgent_requests": 3
+  },
+  {
+    "file": "small_seed05.json",
+    "scenario": "small_seed05_3v_10n_3u",
+    "group": "small",
+    "replicate": 5,
+    "seed": 45105,
+    "vehicles": 3,
+    "normal_requests": 10,
+    "urgent_requests": 3
+  },
+  {
+    "file": "medium_seed01.json",
+    "scenario": "medium_seed01_5v_30n_6u",
+    "group": "medium",
+    "replicate": 1,
+    "seed": 6205,
+    "vehicles": 5,
+    "normal_requests": 30,
+    "urgent_requests": 6
+  },
+  {
+    "file": "medium_seed02.json",
+    "scenario": "medium_seed02_5v_30n_6u",
+    "group": "medium",
+    "replicate": 2,
+    "seed": 16205,
+    "vehicles": 5,
+    "normal_requests": 30,
+    "urgent_requests": 6
+  },
+  {
+    "file": "medium_seed03.json",
+    "scenario": "medium_seed03_5v_30n_6u",
+    "group": "medium",
+    "replicate": 3,
+    "seed": 26205,
+    "vehicles": 5,
+    "normal_requests": 30,
+    "urgent_requests": 6
+  },
+  {
+    "file": "medium_seed04.json",
+    "scenario": "medium_seed04_5v_30n_6u",
+    "group": "medium",
+    "replicate": 4,
+    "seed": 36205,
+    "vehicles": 5,
+    "normal_requests": 30,
+    "urgent_requests": 6
+  },
+  {
+    "file": "medium_seed05.json",
+    "scenario": "medium_seed05_5v_30n_6u",
+    "group": "medium",
+    "replicate": 5,
+    "seed": 46205,
+    "vehicles": 5,
+    "normal_requests": 30,
+    "urgent_requests": 6
+  },
+  {
+    "file": "large_seed01.json",
+    "scenario": "large_seed01_8v_60n_12u",
+    "group": "large",
+    "replicate": 1,
+    "seed": 7305,
+    "vehicles": 8,
+    "normal_requests": 60,
+    "urgent_requests": 12
+  },
+  {
+    "file": "large_seed02.json",
+    "scenario": "large_seed02_8v_60n_12u",
+    "group": "large",
+    "replicate": 2,
+    "seed": 17305,
+    "vehicles": 8,
+    "normal_requests": 60,
+    "urgent_requests": 12
+  },
+  {
+    "file": "large_seed03.json",
+    "scenario": "large_seed03_8v_60n_12u",
+    "group": "large",
+    "replicate": 3,
+    "seed": 27305,
+    "vehicles": 8,
+    "normal_requests": 60,
+    "urgent_requests": 12
+  },
+  {
+    "file": "large_seed04.json",
+    "scenario": "large_seed04_8v_60n_12u",
+    "group": "large",
+    "replicate": 4,
+    "seed": 37305,
+    "vehicles": 8,
+    "normal_requests": 60,
+    "urgent_requests": 12
+  },
+  {
+    "file": "large_seed05.json",
+    "scenario": "large_seed05_8v_60n_12u",
+    "group": "large",
+    "replicate": 5,
+    "seed": 47305,
+    "vehicles": 8,
+    "normal_requests": 60,
+    "urgent_requests": 12
+  }
+]

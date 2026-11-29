@@ -1,0 +1,11 @@
+B3 PRECOMPUTATION CACHE EXPERIMENT
+Baseline: B3 with Precomputation.prepare(..., use_cache=False).
+Variant: B3 with Precomputation.prepare(..., use_cache=True).
+Same 15 deterministic scenarios, inputs, seeds, event order, constraints, and random values.
+All B3 per-request output records were exactly identical in every scenario.
+
+SMALL: mean runtime 0.016919s -> 0.017550s; change +3.73%; exact decisions identical=True
+MEDIUM: mean runtime 0.347957s -> 0.350619s; change +0.77%; exact decisions identical=True
+LARGE: mean runtime 5.827131s -> 5.323062s; change -8.65%; exact decisions identical=True
+
+Interpretation: cache had negligible/negative impact on Small and Medium, and a modest benefit on Large. This is not a major optimization of B3 urgent relocation search. B3 already uses the B2 precomputation for its normal-request potential calculation; the cache experiment only changes reuse of that result. The expensive urgent-readiness OD insertion probes and relocation branch search remain separate.

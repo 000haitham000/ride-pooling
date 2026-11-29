@@ -1,0 +1,96 @@
+
+MULTI-SCENARIO FOUR-ALGORITHM BENCHMARK
+
+--- large_seed01_6v_40n_8u ---
+B0 - Greedy Insertion        normal= 30/40  urgent-valid= 6/8  (raw= 6) escalated= 1 runtime_med=0.015281s
+B1 - Potential-aware         normal= 31/40  urgent-valid= 4/8  (raw= 4) escalated= 2 runtime_med=0.041445s
+B2 - Precomputation          normal= 31/40  urgent-valid= 4/8  (raw= 4) escalated= 2 runtime_med=0.021859s
+B3 - Urgent Extension        normal= 23/40  urgent-valid= 6/8  (raw= 6) escalated= 1 runtime_med=1.548918s
+
+--- large_seed02_6v_40n_8u ---
+B0 - Greedy Insertion        normal= 31/40  urgent-valid= 4/8  (raw= 4) escalated= 3 runtime_med=0.020173s
+B1 - Potential-aware         normal= 30/40  urgent-valid= 3/8  (raw= 3) escalated= 4 runtime_med=0.047214s
+B2 - Precomputation          normal= 30/40  urgent-valid= 3/8  (raw= 3) escalated= 4 runtime_med=0.027161s
+B3 - Urgent Extension        normal= 25/40  urgent-valid= 5/8  (raw= 5) escalated= 1 runtime_med=1.266288s
+
+--- large_seed03_6v_40n_8u ---
+B0 - Greedy Insertion        normal= 29/40  urgent-valid= 3/8  (raw= 3) escalated= 5 runtime_med=0.012697s
+B1 - Potential-aware         normal= 27/40  urgent-valid= 4/8  (raw= 4) escalated= 4 runtime_med=0.051698s
+B2 - Precomputation          normal= 27/40  urgent-valid= 4/8  (raw= 4) escalated= 4 runtime_med=0.027188s
+B3 - Urgent Extension        normal= 25/40  urgent-valid= 6/8  (raw= 6) escalated= 2 runtime_med=3.756945s
+
+--- large_seed04_6v_40n_8u ---
+B0 - Greedy Insertion        normal= 30/40  urgent-valid= 2/8  (raw= 2) escalated= 6 runtime_med=0.013511s
+B1 - Potential-aware         normal= 29/40  urgent-valid= 2/8  (raw= 2) escalated= 6 runtime_med=0.062989s
+B2 - Precomputation          normal= 29/40  urgent-valid= 2/8  (raw= 2) escalated= 6 runtime_med=0.025774s
+B3 - Urgent Extension        normal= 22/40  urgent-valid= 6/8  (raw= 6) escalated= 2 runtime_med=1.792737s
+
+--- large_seed05_6v_40n_8u ---
+B0 - Greedy Insertion        normal= 27/40  urgent-valid= 3/8  (raw= 3) escalated= 3 runtime_med=0.018877s
+B1 - Potential-aware         normal= 26/40  urgent-valid= 2/8  (raw= 2) escalated= 5 runtime_med=0.064964s
+B2 - Precomputation          normal= 26/40  urgent-valid= 2/8  (raw= 2) escalated= 5 runtime_med=0.031519s
+B3 - Urgent Extension        normal= 25/40  urgent-valid= 4/8  (raw= 4) escalated= 3 runtime_med=20.770765s
+
+--- medium_seed01_4v_20n_4u ---
+B0 - Greedy Insertion        normal= 15/20  urgent-valid= 1/4  (raw= 1) escalated= 3 runtime_med=0.005918s
+B1 - Potential-aware         normal= 16/20  urgent-valid= 1/4  (raw= 1) escalated= 3 runtime_med=0.009828s
+B2 - Precomputation          normal= 16/20  urgent-valid= 1/4  (raw= 1) escalated= 3 runtime_med=0.007687s
+B3 - Urgent Extension        normal= 13/20  urgent-valid= 1/4  (raw= 1) escalated= 3 runtime_med=0.657464s
+
+--- medium_seed02_4v_20n_4u ---
+B0 - Greedy Insertion        normal=  9/20  urgent-valid= 2/4  (raw= 2) escalated= 2 runtime_med=0.002228s
+B1 - Potential-aware         normal= 11/20  urgent-valid= 0/4  (raw= 0) escalated= 4 runtime_med=0.008187s
+B2 - Precomputation          normal= 11/20  urgent-valid= 0/4  (raw= 0) escalated= 4 runtime_med=0.006606s
+B3 - Urgent Extension        normal=  7/20  urgent-valid= 2/4  (raw= 2) escalated= 2 runtime_med=0.289433s
+
+--- medium_seed03_4v_20n_4u ---
+B0 - Greedy Insertion        normal= 12/20  urgent-valid= 1/4  (raw= 1) escalated= 3 runtime_med=0.004066s
+B1 - Potential-aware         normal= 12/20  urgent-valid= 1/4  (raw= 1) escalated= 3 runtime_med=0.007865s
+B2 - Precomputation          normal= 12/20  urgent-valid= 1/4  (raw= 1) escalated= 3 runtime_med=0.005477s
+B3 - Urgent Extension        normal= 11/20  urgent-valid= 2/4  (raw= 2) escalated= 2 runtime_med=0.282558s
+
+--- medium_seed04_4v_20n_4u ---
+B0 - Greedy Insertion        normal= 15/20  urgent-valid= 1/4  (raw= 1) escalated= 3 runtime_med=0.003755s
+B1 - Potential-aware         normal= 15/20  urgent-valid= 1/4  (raw= 1) escalated= 2 runtime_med=0.008746s
+B2 - Precomputation          normal= 15/20  urgent-valid= 1/4  (raw= 1) escalated= 2 runtime_med=0.006732s
+B3 - Urgent Extension        normal= 10/20  urgent-valid= 3/4  (raw= 3) escalated= 1 runtime_med=0.280592s
+
+--- medium_seed05_4v_20n_4u ---
+B0 - Greedy Insertion        normal= 16/20  urgent-valid= 0/4  (raw= 0) escalated= 4 runtime_med=0.003276s
+B1 - Potential-aware         normal= 17/20  urgent-valid= 0/4  (raw= 0) escalated= 4 runtime_med=0.008103s
+B2 - Precomputation          normal= 17/20  urgent-valid= 0/4  (raw= 0) escalated= 4 runtime_med=0.005969s
+B3 - Urgent Extension        normal= 13/20  urgent-valid= 3/4  (raw= 3) escalated= 0 runtime_med=0.229736s
+
+--- small_seed01_2v_6n_2u ---
+B0 - Greedy Insertion        normal=  5/6   urgent-valid= 1/2  (raw= 1) escalated= 1 runtime_med=0.000920s
+B1 - Potential-aware         normal=  5/6   urgent-valid= 1/2  (raw= 1) escalated= 1 runtime_med=0.000907s
+B2 - Precomputation          normal=  5/6   urgent-valid= 1/2  (raw= 1) escalated= 1 runtime_med=0.001663s
+B3 - Urgent Extension        normal=  3/6   urgent-valid= 1/2  (raw= 1) escalated= 1 runtime_med=0.010365s
+
+--- small_seed02_2v_6n_2u ---
+B0 - Greedy Insertion        normal=  3/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.000450s
+B1 - Potential-aware         normal=  4/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.000722s
+B2 - Precomputation          normal=  4/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.000805s
+B3 - Urgent Extension        normal=  4/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.026182s
+
+--- small_seed03_2v_6n_2u ---
+B0 - Greedy Insertion        normal=  3/6   urgent-valid= 1/2  (raw= 1) escalated= 1 runtime_med=0.000717s
+B1 - Potential-aware         normal=  3/6   urgent-valid= 1/2  (raw= 1) escalated= 1 runtime_med=0.000685s
+B2 - Precomputation          normal=  3/6   urgent-valid= 1/2  (raw= 1) escalated= 1 runtime_med=0.000857s
+B3 - Urgent Extension        normal=  2/6   urgent-valid= 1/2  (raw= 1) escalated= 1 runtime_med=0.019454s
+
+--- small_seed04_2v_6n_2u ---
+B0 - Greedy Insertion        normal=  5/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.000904s
+B1 - Potential-aware         normal=  5/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.001051s
+B2 - Precomputation          normal=  5/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.001103s
+B3 - Urgent Extension        normal=  2/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.018270s
+
+--- small_seed05_2v_6n_2u ---
+B0 - Greedy Insertion        normal=  3/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.000365s
+B1 - Potential-aware         normal=  3/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.000477s
+B2 - Precomputation          normal=  3/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.000540s
+B3 - Urgent Extension        normal=  3/6   urgent-valid= 0/2  (raw= 0) escalated= 2 runtime_med=0.010325s
+
+Saved: results/multi_scenario/all_scenarios_summary.json
+Saved: results/multi_scenario/all_scenarios_summary.csv
+Saved: results/multi_scenario/by_size_summary.csv

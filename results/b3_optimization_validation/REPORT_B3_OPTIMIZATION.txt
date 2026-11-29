@@ -1,0 +1,19 @@
+B3 EXACT-PRESERVING OPTIMIZATION VALIDATION
+
+Compared the previous dispatcher against the optimized dispatcher on the same 15 deterministic Small/Medium/Large benchmark instances (five seeds per group).
+
+Optimizations:
+1. Incremental urgent-reserve profiles: compute each vehicle baseline OD response profile once per normal request; for each candidate insertion recompute only the changed vehicle and reuse all unchanged profiles.
+2. Targeted relocation rollback: save and restore only the source/target tours and moved request assignment per branch, instead of copying/restoring the full fleet state.
+3. Existing duplicate-state memoization remains enabled.
+
+Operational equality: PASS — all request-level B3 outputs were exactly identical in all 15 paired instances. This compares request order, selected vehicle, acceptance/rejection/escalation, probability, potential, score, arrival time, and urgent hard-cap outcome.
+
+Mean runtime across five instances per group:
+Small: 0.060391s -> 0.052173s; reduction 13.61%; speedup 1.16x
+Medium: 1.399777s -> 0.993938s; reduction 28.99%; speedup 1.41x
+Large: 2.514274s -> 1.149062s; reduction 54.30%; speedup 2.19x
+
+Detailed before/after scenario JSON files are retained in before/ and after/. The exact prior dispatcher source is retained as urgent_fleet_dispatcher_before.py.
+
+Runtime is machine-dependent; use repeated medians for formal timing studies.

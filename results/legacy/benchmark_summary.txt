@@ -1,0 +1,46 @@
+Ride-Pooling benchmark summary
+==============================
+
+All timings below were measured in the current execution environment. They
+are diagnostic and should be repeated on the target machine before publication.
+
+B1/B2 correctness
+------------------
+B1 and B2 produced identical per-request decisions and potential-related
+values on the full scenario. Exact potential equivalence is tested for fleets
+of 2, 3, 5, and 10 vehicles, including a case with only one available vehicle.
+
+Potential-only microbenchmark (30 repeats, 10 future requests)
+--------------------------------------------------------------
+Vehicles    B1 median (ms)    B2 median (ms)    B1/B2
+3           0.1090            0.0639            1.70x
+5           0.2884            0.1046            2.76x
+10          1.1369            0.2181            5.21x
+20          4.4643            0.5671            7.87x
+40          17.4632           1.5402            11.34x
+
+End-to-end full-scenario benchmark (30 repeats)
+----------------------------------------------
+B1 median: 2.0700 ms; mean: 2.1757 ms; standard deviation: 0.2732 ms
+B2 median: 1.8790 ms; mean: 1.9760 ms; standard deviation: 0.2968 ms
+Median ratio B1/B2: 1.10x
+
+B3 proactive-reserve benchmark (30 repeats)
+-------------------------------------------
+Normal accepted: 8/10
+Urgent accepted: 2/2; escalated: 0
+Median runtime: 51.1689 ms
+Mean runtime: 52.7722 ms; standard deviation: 5.6173 ms
+Minimum: 45.9387 ms; maximum: 73.6005 ms
+Decisions were identical across all 30 deterministic repeats.
+
+Interpretation
+--------------
+The shared top-two method reduces isolated potential-calculation cost as
+fleet size grows. Its end-to-end improvement on the small scenario is modest
+because insertion and dispatch overhead remain. B3 incurs additional work
+because it evaluates future urgent reachability for alternative normal-request
+assignments. In the supplied scenario, B3 accepts both urgent requests while
+accepting 8 normal requests. B0 accepts 10 normal and 1 urgent request; B1/B2
+accept 10 normal and 0 urgent requests. This is a clear urgent-service gain
+with a normal-service trade-off, not universal dominance on every metric.

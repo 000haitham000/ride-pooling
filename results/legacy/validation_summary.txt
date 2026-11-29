@@ -1,0 +1,43 @@
+Ride-Pooling updated package validation
+=======================================
+
+Pytest: 27 passed
+B1/B2 standalone equivalence script: passed
+Original U* escalation regression script: passed
+Original R2 relocation regression script: passed
+Full 3-vehicle / 10-normal / 2-urgent scenario: completed
+Full-scenario B1/B2 per-request equivalence: passed
+Potential leave-one-out exactness tests (2, 3, 5, 10 vehicles): passed
+B3 proactive-reserve regression: passed
+B3 urgent hard-cap checks: U1 and U2 both accepted within limits
+B3 repeated deterministic benchmark (30 repeats): passed
+
+B3 proactive urgent reserve
+---------------------------
+B3 forecasts each candidate fleet plan at +4 and +8 time units and probes
+all directed origin-destination pairs under the urgent 1.5x direct-time cap.
+Its robust reserve score combines hard-cap coverage, expected urgent
+acceptance probability (infeasible OD pairs count as zero), and lower-tail
+performance. The default reserve-priority weight is 4.5.
+
+On the supplied deterministic scenario:
+- Normal requests accepted by B3: 8/10
+- Urgent requests accepted by B3: 2/2
+- Urgent escalations by B3: 0
+- U1 arrival: 14.0; hard limit: 16.0
+- U2 arrival: 14.0; hard limit: 15.5
+
+B3 intentionally trades two normal requests for full urgent coverage. All
+committed tours passed the existing capacity, lock, and deadline checks.
+The result demonstrates the intended urgent-service advantage on this fixed
+scenario; it does not establish statistical dominance across random scenarios.
+
+Repeated timing over 30 identical runs: median 51.1689 ms, mean 52.7722 ms,
+standard deviation 5.6173 ms. All 30 runs produced identical decisions.
+
+B1/B2 performance
+------------------
+B2's shared top-two response-envelope method preserves exact B1 potential
+values and reduces the isolated potential calculation time. The measured
+end-to-end speedup on this small scenario is modest. See
+results/benchmark_summary.txt and the scripts in benchmarks/.

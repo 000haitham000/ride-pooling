@@ -1,0 +1,16 @@
+{
+  "algorithm": "B3 - Urgent Extension",
+  "scenario": "scenarios/full_scenario.json",
+  "repeats": 30,
+  "deterministic_decisions": true,
+  "normal_accepted": 8,
+  "urgent_accepted": 2,
+  "urgent_escalated": 0,
+  "runtime_seconds": {
+    "mean": 0.05277219629997868,
+    "median": 0.05116886899998008,
+    "stdev": 0.005617256374895541,
+    "min": 0.045938718000002154,
+    "max": 0.07360049400006119
+  }
+}

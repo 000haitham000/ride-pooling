@@ -1,0 +1,32 @@
+MULTI-SCENARIO BENCHMARK — INTERPRETATION
+
+Design: 3 sizes × 5 independent deterministic seeds = 15 instances. All four algorithms receive identical event streams within each instance. B0/B1/B2 use a common urgent direct-insertion gate (mu=1, hard cap 1.5× direct time, common random acceptance); B3 uses the same urgent cap and probability with proactive reserve and relocation.
+
+MEAN RESULTS ACROSS FIVE SEEDS
+
+Size    Algorithm     Normal acceptance rate (mean ± SD)    Urgent hard-cap service rate (mean ± SD)    Median runtime
+Small   B0            63.3% ± 18.3%                         20.0% ± 27.4%                               0.00072 s
+Small   B1            66.7% ± 16.7%                         20.0% ± 27.4%                               0.00072 s
+Small   B2            66.7% ± 16.7%                         20.0% ± 27.4%                               0.00086 s
+Small   B3            46.7% ± 13.9%                         20.0% ± 27.4%                               0.01827 s
+
+Medium  B0            67.0% ± 14.4%                         25.0% ± 17.7%                               0.00376 s
+Medium  B1            71.0% ± 12.9%                         15.0% ± 13.7%                               0.00819 s
+Medium  B2            71.0% ± 12.9%                         15.0% ± 13.7%                               0.00661 s
+Medium  B3            54.0% ± 12.4%                         55.0% ± 20.9%                               0.28256 s
+
+Large   B0            73.5% ± 3.8%                          45.0% ± 19.0%                               0.01528 s
+Large   B1            71.5% ± 5.2%                          37.5% ± 12.5%                               0.05170 s
+Large   B2            71.5% ± 5.2%                          37.5% ± 12.5%                               0.02716 s
+Large   B3            60.0% ± 3.5%                          67.5% ± 11.2%                               1.79274 s
+
+MAXIMUM OBSERVED RUNTIME FOR B3: Small 0.0262 s; Medium 0.6575 s; Large 20.7708 s.
+
+Interpretation:
+1. B3 does not improve urgent service in the small group and has lower normal acceptance plus substantial overhead.
+2. B3 has a clear urgent-service advantage in the medium and large groups, but normal acceptance is lower.
+3. B3's relocation search has a long-tail runtime problem; the large-group maximum is much higher than its median.
+4. B1 and B2 produce identical outcomes in every tested instance. B2 is faster in medium/large groups here, but not in the smallest group.
+5. Five seeds per size are exploratory only; they do not establish statistical significance or universal superiority.
+
+All detailed outputs and per-seed records are in all_scenarios_summary.json and all_scenarios_summary.csv.
