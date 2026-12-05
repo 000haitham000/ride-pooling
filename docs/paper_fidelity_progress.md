@@ -1,15 +1,16 @@
 # Paper-fidelity progress log
 
-Last updated: 2026-12-05 (session 2). Branch `testing-for-gaps`, last commit `2ce7134` (all gap work);
-`docs/developers_report.md` written afterwards, not yet committed.
+Last updated: 2026-12-05 (end of session 2). Branch `testing-for-gaps`. All gaps P01–P13 reviewed;
+the developers' report is `docs/developers_report.md` (committed).
 
 ## Working method (agreed with the user)
 
 Go **gap by gap**: (1) explain the gap clearly with a concrete example, (2) propose the fixture and
 test, (3) implement only after the user agrees, (4) run it and show the failure output. The user
 reviews code closely and commits/pushes themselves. Plain-language explanations for the
-development team go in `docs/gap_explanations.md`; the user wants them written **all together at
-the end** for consistency (P01, P02 drafted already). Be precise about *which* component a statement
+development team live in `docs/developers_report.md` (one section per gap: summary + details,
+status label; written all together at the end for consistency). Gaps about functionality that
+does not exist get an explanation or feature request instead of a test. Be precise about *which* component a statement
 refers to (e.g. `InsertionAlgorithm` vs `Potential`, used vs unused method) — mixing them confused
 the discussion once.
 
@@ -36,12 +37,16 @@ the discussion once.
 
 ## Gap status
 
+Report labels: NEEDS WORK = P01–P10 (P05 together with P04; P06 = B1 lifecycle; P08 lower
+priority); NO WORK NEEDED = P11–P13. Current results: `tests/paper_fidelity` 18 passed / 11 failed
+(all 11 = gap tests of P01–P04); whole pytest suite 46 passed / 11 failed.
+
 | Gap | Status | Tests |
 |---|---|---|
-| P01 remaining deadlines ignored | **Done** (commit `1136a28`) | `tests/paper_fidelity/test_p01_full_tour_feasibility.py`: 3 controls pass, 2 gap tests fail (arrival 4 vs 6; potential 0.966457 vs 0.754094, of which +0.102 from P01 and the rest from P02) |
-| P02 vehicle treated as parked at next stop | **Done (underestimate case)**, uncommitted | `tests/paper_fidelity/test_p02_tour_after_next_stop.py`: 6 controls pass, 3 gap tests fail (e=3: delivery 10 vs 8; e=6: 13 vs 9; potential 0.496196 vs 0.610855, all from e > 1). Overestimate case skipped by user decision: same gap, other direction |
-| P03 full-after-next-stop vehicle discarded | **Done**, uncommitted | `tests/paper_fidelity/test_p03_capacity_after_next_stop.py`: 5 controls pass, 4 gap tests fail (evaluate_future_request None at e = 0.5/2/4 vs delivery 5/5/6; potential 0 vs 0.721603) |
-| P04 no cross-tour relocation (K′) in normal dispatch | **Done**, uncommitted | `tests/paper_fidelity/test_p04_cross_tour_reinsertion.py`: 4 controls pass, 2 gap tests fail (B1 and B2: best option probability 0.367879 (V2, delivery 12) vs 0.882497 (V1 with R2 moved to V2, delivery 5)). Eligibility/rollback tests deferred as specs until relocation exists |
+| P01 remaining deadlines ignored | **Done** | `tests/paper_fidelity/test_p01_full_tour_feasibility.py`: 3 controls pass, 2 gap tests fail (arrival 4 vs 6; potential 0.966457 vs 0.754094, of which +0.102 from P01 and the rest from P02) |
+| P02 vehicle treated as parked at next stop | **Done (underestimate case)** | `tests/paper_fidelity/test_p02_tour_after_next_stop.py`: 6 controls pass, 3 gap tests fail (e=3: delivery 10 vs 8; e=6: 13 vs 9; potential 0.496196 vs 0.610855, all from e > 1). Overestimate case skipped by user decision: same gap, other direction |
+| P03 full-after-next-stop vehicle discarded | **Done** | `tests/paper_fidelity/test_p03_capacity_after_next_stop.py`: 5 controls pass, 4 gap tests fail (evaluate_future_request None at e = 0.5/2/4 vs delivery 5/5/6; potential 0 vs 0.721603) |
+| P04 no cross-tour relocation (K′) in normal dispatch | **Done** | `tests/paper_fidelity/test_p04_cross_tour_reinsertion.py`: 4 controls pass, 2 gap tests fail (B1 and B2: best option probability 0.367879 (V2, delivery 12) vs 0.882497 (V1 with R2 moved to V2, delivery 5)). Eligibility/rollback tests deferred as specs until relocation exists |
 | P05 ruined-tour sets | **Spec only** (untestable until P04 is fixed; see below) | — |
 | P06 potential computed inside dispatch | **Explanation only** (user decision: no test; see below) | — |
 | P07 party size / capacity | **Feature request only** (user decision: no test; feature absent) | — |
