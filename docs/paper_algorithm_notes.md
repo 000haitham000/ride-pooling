@@ -34,7 +34,7 @@ Items marked **[ambiguity]** must not be turned into hard expectations without a
   Stopped when the next request arrives; already computed reinsertions stay usable.
 - A precomputed reinsertion stays valid after the next insert if the tours involved were not
   changed and "the customer in question has not been and would not have been picked up yet" (p. 555).
-  **[ambiguity]** whether a customer whose pickup is the committed next stop is eligible.
+  **[ambiguity → decided: not eligible]** whether a customer whose pickup is the committed next stop is eligible.
 - Effort O(n̄_k²) per customer and tour; O(n³) overall worst case.
 
 ## 3. Algorithm 5 — insertion (Appendix C, pp. 576–578)
@@ -103,6 +103,7 @@ never cross and one tour is best throughout. A non-last (rising) curve and a las
 (constant) curve **can cross inside one intersection interval**; then "best tour for the
 interval" (one tour per interval) and a pointwise upper envelope differ.
 **[ambiguity]** which one the paper means; the code's envelope integration (P13) gives a value ≥ per-interval best.
+**Decided: cutting at crossings (envelope) is the right reading; not a gap.**
 
 ### Algorithm 3 — CalculateTotalPotential(insert into k, PC) (p. 561)
 
@@ -119,8 +120,9 @@ return best
   If only one feasible destination, it is chosen automatically.
 - **[ambiguity]** For k ∈ K′, the original tour k₀ that k was derived from is not named explicitly
   in K̂ (only via "K′_k"). Literal reading leaves k₀ unruined although it changes.
+  **Decided: k₀ is ruined.**
 - **[ambiguity]** Alternatives of untouched tours whose *receiving* tour is k or k″ are not
-  listed in K̂, although they become invalid.
+  listed in K̂, although they become invalid. **Decided: they are ruined.**
 
 ### Algorithm 4 — evaluation of inserts (p. 561)
 
